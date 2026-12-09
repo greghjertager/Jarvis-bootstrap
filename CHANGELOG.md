@@ -3,7 +3,6 @@ Every change to the Charter gets a version, a date, and the reason. Tool setups 
 
 ## Claude skill · 2026-12-08 (no Charter change)
 - Added `claude-skill/`: Jarvis packaged as a Claude skill (`jarvis.skill`). Add the skill, say "Morning, Jarvis", and on the first run Jarvis installs himself: he follows the bundled setup prompt, asks four questions, and builds his own vault. The user only creates or approves the vault folder. Plain text only, no scripts.
-- Idea from Greg Hjertager: make the install as simple as possible by shipping one package and letting the AI do the heavy lifting.
 
 ## Guide · 2026-11-16 (no Charter change)
 - `GETTING_STARTED.md` now has its own step-by-step section for each supported AI: ChatGPT, Claude, Gemini, Copilot, Grok, and Codex, plus shared help (won't take the ZIP, text instead of a file, no place for a home, saving).
