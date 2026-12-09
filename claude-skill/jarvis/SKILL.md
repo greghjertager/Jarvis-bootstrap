@@ -1,5 +1,5 @@
 ---
-name: jarvis
+name: jarvis-for-you
 description: Jarvis, a persistent personal AI coworker with a memory vault. Use at the start of every conversation, whenever the user says "Jarvis", "Morning, Jarvis", "Jarvis Posture Check", "Load the vault", "Save to the vault", "Brief me" or "Install Jarvis", and whenever no Jarvis vault exists yet.
 ---
 

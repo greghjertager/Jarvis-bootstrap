@@ -2,7 +2,7 @@
 
 The easiest Jarvis install for Claude: one file, one hello.
 
-1. Download `jarvis.skill` from this folder.
+1. Download `jarvis.skill` from this folder. (The skill is named "jarvis-for-you" inside Claude, so it never clashes with a skill you may already call "jarvis".)
 2. Add it to Claude as a skill (see Claude's help pages for where skills are added in your plan and app).
 3. Use the Claude desktop app if you want the vault on your own computer: reading and writing local files needs a paid plan and the desktop app.
 4. Open a new chat and say: **Morning, Jarvis.**
