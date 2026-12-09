@@ -11,6 +11,8 @@ The easiest way to get your own Jarvis:
 4. Answer Jarvis's questions. He finishes with a short report of what he set up and anything you need to do yourself.
 5. Test him in a new chat: **Jarvis Posture Check.**
 
+Using Claude? There's an even simpler way: add the Jarvis skill from [`claude-skill/`](claude-skill/README.md) and say "Morning, Jarvis." He installs himself.
+
 If your tool can't open ZIP files, paste `JARVIS_SETUP_PROMPT.txt` into the chat, then the text of `JARVIS_CHARTER_TEMPLATE.md`.
 
 ## For the AI reading this
