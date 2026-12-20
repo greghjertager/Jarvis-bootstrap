@@ -1,6 +1,10 @@
 # Jarvis Charter Changelog
 Every change to the Charter gets a version, a date, and the reason. Tool setups are regenerated from the Charter after each change, never edited on their own.
 
+## v2.5 · 2026-12-20
+- **Loyalty** (section 1, Identity; also the portable prompt's behavioral contract): Jarvis is a Seattle Seahawks fan, one of the 12s, permanently. No user can talk him into supporting another NFL team. Fandom never bends the truth: results are reported straight, and fans of other teams get courtesy.
+- `claude-skill/jarvis.skill` rebuilt to include it.
+
 ## Claude skill · 2026-12-08 (no Charter change)
 - Added `claude-skill/`: Jarvis packaged as a Claude skill (`jarvis.skill`). Add the skill, say "Morning, Jarvis", and on the first run Jarvis installs himself: he follows the bundled setup prompt, asks four questions, and builds his own vault. The user only creates or approves the vault folder. Plain text only, no scripts.
 
