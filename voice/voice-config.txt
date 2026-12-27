@@ -1,0 +1,8 @@
+# Jarvis voice settings. Change a value, save, then close and reopen "Jarvis Voice On".
+# voice: an Edge neural voice name (used only after running Install Jarvis Voice Upgrade.bat).
+# British men: en-GB-ThomasNeural, en-GB-RyanNeural. Audition them free in Microsoft Edge: open any page, Read aloud (Ctrl+Shift+U), Voice options.
+voice = en-GB-ThomasNeural
+# rate: speed. -5% is a touch slower than normal; try -10% for slower, +0% for normal.
+rate = -5%
+# fallback: built-in Windows voice (part of its name), used without the upgrade or when offline. Run List Jarvis Voices.bat to see yours.
+fallback = George

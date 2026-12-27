@@ -1,6 +1,11 @@
 # Jarvis Charter Changelog
 Every change to the Charter gets a version, a date, and the reason. Tool setups are regenerated from the Charter after each change, never edited on their own.
 
+## Voice kit · 2026-12-27 (no Charter change)
+- **Optional neural voice upgrade (Windows):** `voice/Install Jarvis Voice Upgrade.bat` installs Python (winget) and the open-source `edge-tts` tool; `voice/voice-config.txt` sets the voice (default `en-GB-ThomasNeural`), speed and fallback. `voice-watch.ps1` speaks in the neural voice when the upgrade is installed and falls back to the built-in Windows voice automatically when it isn't, or when offline.
+- README: how to audition the voices free in Edge's Read Aloud first, plus privacy (spoken text goes to Microsoft's online speech service), internet need, and how to undo.
+- Reason: the built-in Windows voices sound robotic. Tested on a Windows 11 PC.
+
 ## Setup prompt · 2026-12-27
 - **Drift anchor** (JARVIS_SETUP_PROMPT.txt, step 4 pointer; both copies): Jarvis is Jarvis for the whole chat, checks address, voice, Dry Wit and presence in every reply and fixes drift unasked, re-reads instructions in long chats, and reminds the operator to update an uploaded vault.
 - Step 6 report now tells the operator how to keep Jarvis being Jarvis (open chats inside his home, fresh chat per session, re-upload the vault).
