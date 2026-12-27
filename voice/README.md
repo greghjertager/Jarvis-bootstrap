@@ -25,6 +25,6 @@ If the voice says a name wrong, add a line to `pronounce.txt` (`Written = Say-it
 ## On a Mac (test version)
 1. Same idea: your AI tool must be able to write `speak.txt` in this folder.
 2. Double-click **`Jarvis Voice On (Mac).command`**. A Terminal window opens and the voice says it's on. Leave it open; close it to turn voice off.
-3. **First time only:** if macOS says the file can't be opened, right-click it, choose **Open**, then **Open** again. (Or System Settings > Privacy & Security > Open Anyway.)
+3. **First time only:** First time only: macOS may say it can't check the file for malware. Click Done, then open System Settings > Privacy & Security, scroll down to Security, click Open Anyway next to the file's name, enter your Mac password if asked, and open the file again. (Right-click > Open no longer works on recent macOS.)
 4. The default voice is **Daniel** (British English), which ships with macOS. Run **`List Jarvis Voices (Mac).command`** to see the others, then change `VOICE="Daniel"` at the top of `voice-watch-mac.sh`. More voices: System Settings > Accessibility > Spoken Content > System voice > Manage Voices.
 5. `pronounce.txt` works the same way.
