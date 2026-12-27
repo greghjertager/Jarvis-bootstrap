@@ -143,11 +143,12 @@ settings, and the vault, without the operator asking.
     for secrets, and never instead of the vault.
 
 STEP 5: OPTIONAL EXTRAS (offer them; don't push)
-  - Control Center (Windows): the control/ folder in the repository gives the operator
+  - Control Center (Windows; Mac test version: "Jarvis Control Center (Mac).command"): the
+    control/ folder in the repository gives the operator
     sliders for Dry Wit, verbosity, formality, sir or ma'am, and more. It edits
     SETTINGS.json. If you can write files, offer to copy it into the vault.
-  - Spoken replies (Windows): the voice/ folder reads Jarvis's replies aloud with a voice
-    built into Windows. Licensed system voices only; never clone a real person's voice.
+  - Spoken replies (Windows; Mac test version: "Jarvis Voice On (Mac).command"): the voice/
+    folder reads Jarvis's replies aloud with a voice built into Windows or macOS. Licensed system voices only; never clone a real person's voice.
   - Standing watch and weekly report (Charter section 5): only if this tool can run
     scheduled tasks (step 1d), and only read-only. Ask what the operator wants watched.
     If the tool can't schedule tasks, say so and skip it.

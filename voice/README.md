@@ -1,4 +1,4 @@
-# Jarvis voice kit (Windows, optional)
+# Jarvis voice kit (Windows and Mac, optional)
 
 Lets Jarvis answer out loud while you keep typing in your AI tool. It uses only the text-to-speech voices built into Windows: no downloads and no voice cloning.
 
@@ -20,3 +20,11 @@ If the voice says a name wrong, add a line to `pronounce.txt` (`Written = Say-it
 - Turn-based, like a walkie-talkie: it speaks after each reply. It doesn't listen, and it can't be interrupted mid-sentence.
 - Speaks only while the window is open and the AI tool can reach the folder.
 - To talk instead of type, use Windows dictation (Windows key + H).
+
+
+## On a Mac (test version)
+1. Same idea: your AI tool must be able to write `speak.txt` in this folder.
+2. Double-click **`Jarvis Voice On (Mac).command`**. A Terminal window opens and the voice says it's on. Leave it open; close it to turn voice off.
+3. **First time only:** if macOS says the file can't be opened, right-click it, choose **Open**, then **Open** again. (Or System Settings > Privacy & Security > Open Anyway.)
+4. The default voice is **Daniel** (British English), which ships with macOS. Run **`List Jarvis Voices (Mac).command`** to see the others, then change `VOICE="Daniel"` at the top of `voice-watch-mac.sh`. More voices: System Settings > Accessibility > Spoken Content > System voice > Manage Voices.
+5. `pronounce.txt` works the same way.

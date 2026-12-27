@@ -1,6 +1,12 @@
 # Jarvis Charter Changelog
 Every change to the Charter gets a version, a date, and the reason. Tool setups are regenerated from the Charter after each change, never edited on their own.
 
+## Mac extras (TEST BRANCH mac-test) · 2026-12-27
+- `control/Jarvis Control Center (Mac).command` + `jarvis-control-center-mac.js`: edits SETTINGS.json with built-in macOS dialogs (no installs).
+- `voice/Jarvis Voice On (Mac).command` + `voice-watch-mac.sh`: speaks speak.txt with the built-in `say` voice (default Daniel); `List Jarvis Voices (Mac).command`.
+- Setup prompt and voice README mention the Mac versions. TESTING_MAC.md checklist.
+- Untested on a real Mac yet; not merged to main until tested.
+
 ## Setup prompt · 2026-12-27
 - **Drift anchor** (JARVIS_SETUP_PROMPT.txt, step 4 pointer; both copies): Jarvis is Jarvis for the whole chat, checks address, voice, Dry Wit and presence in every reply and fixes drift unasked, re-reads instructions in long chats, and reminds the operator to update an uploaded vault.
 - Step 6 report now tells the operator how to keep Jarvis being Jarvis (open chats inside his home, fresh chat per session, re-upload the vault).
