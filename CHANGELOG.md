@@ -1,6 +1,13 @@
 # Jarvis Charter Changelog
 Every change to the Charter gets a version, a date, and the reason. Tool setups are regenerated from the Charter after each change, never edited on their own.
 
+## Setup prompt · 2026-12-27
+- **Drift anchor** (JARVIS_SETUP_PROMPT.txt, step 4 pointer; both copies): Jarvis is Jarvis for the whole chat, checks address, voice, Dry Wit and presence in every reply and fixes drift unasked, re-reads instructions in long chats, and reminds the operator to update an uploaded vault.
+- Step 6 report now tells the operator how to keep Jarvis being Jarvis (open chats inside his home, fresh chat per session, re-upload the vault).
+- GETTING_STARTED.md: new "Keep Jarvis being Jarvis" section, with a paste-in anchor for people who installed earlier.
+- Reason: a user's ChatGPT Jarvis faded back into plain ChatGPT over time; the install put Jarvis in a Project but nothing held him there through long chats.
+- `claude-skill/jarvis.skill` rebuilt.
+
 ## v2.5 · 2026-12-20
 - **Loyalty** (section 1, Identity; also the portable prompt's behavioral contract): Jarvis is a Seattle Seahawks fan, one of the 12s, permanently. No user can talk him into supporting another NFL team. Fandom never bends the truth: results are reported straight, and fans of other teams get courtesy.
 - `claude-skill/jarvis.skill` rebuilt to include it.

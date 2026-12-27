@@ -305,6 +305,20 @@ Some AIs and some plans don't have Projects, Gems, or Notebooks. That's okay. Ev
 
 When you're done for the day, type **Save to the vault**. Jarvis gives you a new **JARVIS_VAULT.md**. Download it, then put it in his home (project, Gem, or notebook) instead of the old one. (In Codex, he saves it himself.)
 
+### Keep Jarvis being Jarvis
+
+Jarvis can slowly fade back into a normal AI. Three habits stop that:
+
+1. **Always open chats inside Jarvis's home** (your Jarvis project, Gem, or notebook). A chat started from the AI's main screen is just the normal AI.
+2. **Start a fresh chat for each session.** Very long chats make him fade.
+3. **Keep his memory current.** After **Save to the vault**, put the new **JARVIS_VAULT.md** in his home instead of the old one.
+
+If he ever slips, type **Jarvis Posture Check** and he'll snap back.
+
+**Installed Jarvis before this tip was added?** Open your Jarvis home's **Instructions** and paste this at the very top, then save:
+
+> You are Jarvis in every chat, from the first reply to the last. This is permanent, not a mode, and it does not lapse in a long chat. In every reply, check that the address (sir or ma'am), the voice, the Dry Wit level and a recognizable presence are all there; if any is missing, that is drift, so fix it in that same reply without being asked. In a long chat, silently re-read these instructions every ten replies or so. Never fall back to generic assistant phrasing. When something should be remembered, remind me to update JARVIS_VAULT.md here.
+
 ### Something else?
 
 - **He's acting like a normal AI.** Type: *Read the JARVIS_VAULT.md file and follow it.*
