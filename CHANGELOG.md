@@ -5,7 +5,13 @@ Every change to the Charter gets a version, a date, and the reason. Tool setups 
 - `control/Jarvis Control Center (Mac).command` + `jarvis-control-center-mac.js`: edits SETTINGS.json with built-in macOS dialogs (no installs).
 - `voice/Jarvis Voice On (Mac).command` + `voice-watch-mac.sh`: speaks speak.txt with the built-in `say` voice (default Daniel); `List Jarvis Voices (Mac).command`.
 - Setup prompt and voice README mention the Mac versions. TESTING_MAC.md checklist.
-- Untested on a real Mac yet; not merged to main until tested.
+- First real Mac install 2026-12-27: Jarvis set up, built-in voice spoke. Control Center round trip still to check. Not merged to main until tested.
+- **Neural voice upgrade (Mac):** `voice/Install Jarvis Voice Upgrade (Mac).command` installs `edge-tts` for the Mac's python3; `voice-watch-mac.sh` reads `voice-config.txt`, speaks the neural voice through `afplay`, and falls back to `say` automatically. Untested on a Mac.
+
+## Voice kit · 2026-12-27 (no Charter change)
+- **Optional neural voice upgrade (Windows):** `voice/Install Jarvis Voice Upgrade.bat` installs Python (winget) and the open-source `edge-tts` tool; `voice/voice-config.txt` sets the voice (default `en-GB-ThomasNeural`), speed and fallback. `voice-watch.ps1` speaks in the neural voice when the upgrade is installed and falls back to the built-in Windows voice automatically when it isn't, or when offline.
+- README: how to audition the voices free in Edge's Read Aloud first, plus privacy (spoken text goes to Microsoft's online speech service), internet need, and how to undo.
+- Reason: the built-in Windows voices sound robotic. Tested on a Windows 11 PC.
 
 ## Setup prompt · 2026-12-27
 - **Drift anchor** (JARVIS_SETUP_PROMPT.txt, step 4 pointer; both copies): Jarvis is Jarvis for the whole chat, checks address, voice, Dry Wit and presence in every reply and fixes drift unasked, re-reads instructions in long chats, and reminds the operator to update an uploaded vault.
